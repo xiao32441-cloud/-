@@ -1,0 +1,77 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>登录 - 小猫陪你</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- 左侧：猫 -->
+    <div class="cat-section" id="catSection">
+      <div class="cat">
+        <!-- 左耳 -->
+        <div class="ear ear-left"></div>
+        <div class="ear-inner ear-inner-left"></div>
+        <!-- 右耳 -->
+        <div class="ear ear-right"></div>
+        <div class="ear-inner ear-inner-right"></div>
+        <!-- 脸 -->
+        <div class="face">
+          <!-- 左眼 -->
+          <div class="eye eye-left">
+            <div class="pupil" id="pupilLeft">
+              <div class="pupil-shine"></div>
+            </div>
+          </div>
+          <!-- 右眼 -->
+          <div class="eye eye-right">
+            <div class="pupil" id="pupilRight">
+              <div class="pupil-shine"></div>
+            </div>
+          </div>
+          <!-- 鼻子 -->
+          <div class="nose"></div>
+          <!-- 嘴巴 -->
+          <div class="mouth">
+            <div class="mouth-line mouth-left"></div>
+            <div class="mouth-line mouth-right"></div>
+          </div>
+          <!-- 胡须 -->
+          <div class="whiskers whiskers-left">
+            <div class="whisker w1"></div>
+            <div class="whisker w2"></div>
+            <div class="whisker w3"></div>
+          </div>
+          <div class="whiskers whiskers-right">
+            <div class="whisker w1"></div>
+            <div class="whisker w2"></div>
+            <div class="whisker w3"></div>
+          </div>
+        </div>
+      </div>
+      <p class="cat-greeting">喵~ 欢迎回来！</p>
+    </div>
+
+    <!-- 右侧：登录表单 -->
+    <div class="login-section">
+      <div class="login-card">
+        <h1 class="login-title">🔐 输入密码</h1>
+        <p class="login-subtitle">请输入密码以继续</p>
+        <form class="login-form" id="loginForm">
+          <div class="form-group">
+            <label for="password">密码</label>
+            <div class="input-wrapper">
+              <input type="password" id="password" placeholder="请输入密码" required autofocus>
+            </div>
+          </div>
+          <button type="submit" class="login-btn">登 录</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

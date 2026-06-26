@@ -1,0 +1,128 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>小宝的家 🏠</title>
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+  <div class="home-container">
+
+    <!-- 顶部状态栏 -->
+    <div class="status-bar">
+      <div class="status-item">
+        <span class="status-label">🍗 饱腹度</span>
+        <div class="status-meter"><div class="status-fill hunger-fill" id="hungerFill"></div></div>
+      </div>
+      <div class="cat-name-display">🐱 小宝</div>
+      <div class="status-item">
+        <span class="status-label">💖 开心值</span>
+        <div class="status-meter"><div class="status-fill happy-fill" id="happyFill"></div></div>
+      </div>
+    </div>
+
+    <!-- 主要内容区 -->
+    <div class="main-area">
+
+      <!-- 左侧：食物面板 -->
+      <div class="food-panel">
+        <h3>🍽️ 喂食</h3>
+        <div class="food-items" id="foodItems">
+          <div class="food-item" data-food="fish" data-name="小鱼干" data-hunger="25" data-emoji="🐟">
+            <span class="food-emoji">🐟</span>
+            <span class="food-name">小鱼干</span>
+          </div>
+          <div class="food-item" data-food="milk" data-name="牛奶" data-hunger="15" data-emoji="🥛">
+            <span class="food-emoji">🥛</span>
+            <span class="food-name">牛奶</span>
+          </div>
+          <div class="food-item" data-food="cookie" data-name="猫饼干" data-hunger="20" data-emoji="🍪">
+            <span class="food-emoji">🍪</span>
+            <span class="food-name">猫饼干</span>
+          </div>
+          <div class="food-item" data-food="canned" data-name="罐头" data-hunger="35" data-emoji="🥫">
+            <span class="food-emoji">🥫</span>
+            <span class="food-name">罐头</span>
+          </div>
+          <div class="food-item" data-food="shrimp" data-name="小虾米" data-hunger="10" data-emoji="🦐">
+            <span class="food-emoji">🦐</span>
+            <span class="food-name">小虾米</span>
+          </div>
+          <div class="food-item" data-food="chicken" data-name="鸡肉条" data-hunger="30" data-emoji="🍗">
+            <span class="food-emoji">🍗</span>
+            <span class="food-name">鸡肉条</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 中间：小宝 -->
+      <div class="cat-area" id="catArea">
+        <div class="cat-big" id="catBig">
+          <!-- 耳朵 -->
+          <div class="ear-big ear-big-left"></div>
+          <div class="ear-big-inner ear-big-inner-left"></div>
+          <div class="ear-big ear-big-right"></div>
+          <div class="ear-big-inner ear-big-inner-right"></div>
+          <!-- 脸 -->
+          <div class="face-big">
+            <!-- 眼睛 -->
+            <div class="eye-big eye-big-left">
+              <div class="pupil-big" id="pupilBigLeft">
+                <div class="pupil-big-shine"></div>
+              </div>
+            </div>
+            <div class="eye-big eye-big-right">
+              <div class="pupil-big" id="pupilBigRight">
+                <div class="pupil-big-shine"></div>
+              </div>
+            </div>
+            <!-- 鼻子 -->
+            <div class="nose-big"></div>
+            <!-- 嘴巴 -->
+            <div class="mouth-big">
+              <div class="mouth-big-line mouth-big-left"></div>
+              <div class="mouth-big-line mouth-big-right"></div>
+            </div>
+            <!-- 胡须 -->
+            <div class="whiskers-big whiskers-big-left">
+              <div class="whisker-big wb1"></div>
+              <div class="whisker-big wb2"></div>
+              <div class="whisker-big wb3"></div>
+            </div>
+            <div class="whiskers-big whiskers-big-right">
+              <div class="whisker-big wb1"></div>
+              <div class="whisker-big wb2"></div>
+              <div class="whisker-big wb3"></div>
+            </div>
+          </div>
+        </div>
+        <!-- 气泡对话 -->
+        <div class="speech-bubble" id="speechBubble">喵~ 你好呀！我是小宝 🐱</div>
+        <!-- 抚摸特效 -->
+        <div class="heart-effect" id="heartEffect"></div>
+        <!-- 吃东西特效 -->
+        <div class="eat-effect" id="eatEffect"></div>
+      </div>
+
+      <!-- 右侧：聊天区 -->
+      <div class="chat-panel">
+        <h3>💬 和小宝聊天</h3>
+        <div class="chat-messages" id="chatMessages">
+          <div class="chat-msg cat-msg">
+            <span class="msg-avatar">🐱</span>
+            <span class="msg-text">喵~ 欢迎来找小宝玩！可以摸摸我，也可以喂我好吃的哦~</span>
+          </div>
+        </div>
+        <div class="chat-input-area">
+          <input type="text" class="chat-input" id="chatInput" placeholder="跟小宝说点什么...">
+          <button class="chat-send-btn" id="chatSendBtn">发送</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="home.js"></script>
+</body>
+</html>

@@ -1,0 +1,381 @@
+﻿/* ========== 全局样式 ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+    "Microsoft YaHei", sans-serif;
+  background: linear-gradient(135deg, #fdf6f0 0%, #fce4d6 30%, #f8d5c4 70%, #fde8d0 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* ========== 主容器 ========== */
+.container {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  padding: 40px;
+  max-width: 1000px;
+  width: 100%;
+}
+
+/* ========== 左侧：猫区域 ========== */
+.cat-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.cat {
+  position: relative;
+  width: 260px;
+  height: 300px;
+}
+
+/* ---- 耳朵 ---- */
+.ear {
+  position: absolute;
+  top: 20px;
+  width: 0;
+  height: 0;
+  border-left: 30px solid transparent;
+  border-right: 30px solid transparent;
+  border-bottom: 70px solid #e8976c;
+}
+
+.ear-left {
+  left: 50px;
+  transform: rotate(-15deg);
+}
+
+.ear-right {
+  right: 50px;
+  transform: rotate(15deg);
+}
+
+.ear-inner {
+  position: absolute;
+  top: 38px;
+  width: 0;
+  height: 0;
+  border-left: 18px solid transparent;
+  border-right: 18px solid transparent;
+  border-bottom: 48px solid #f5c1a8;
+}
+
+.ear-inner-left {
+  left: 62px;
+  transform: rotate(-15deg);
+}
+
+.ear-inner-right {
+  right: 62px;
+  transform: rotate(15deg);
+}
+
+/* ---- 脸 ---- */
+.face {
+  position: absolute;
+  top: 60px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 200px;
+  height: 190px;
+  background: #f0a878;
+  border-radius: 50%;
+  box-shadow:
+    inset 0 -10px 20px rgba(0, 0, 0, 0.05),
+    0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* ---- 眼睛 ---- */
+.eye {
+  position: absolute;
+  top: 55px;
+  width: 52px;
+  height: 56px;
+  background: #fff;
+  border-radius: 50%;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.eye-left {
+  left: 35px;
+}
+
+.eye-right {
+  right: 35px;
+}
+
+/* 瞳孔 */
+.pupil {
+  width: 26px;
+  height: 30px;
+  background: #2d1b0e;
+  border-radius: 50%;
+  position: relative;
+  transition: transform 0.08s ease-out;
+}
+
+.pupil-shine {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 8px;
+  height: 8px;
+  background: #fff;
+  border-radius: 50%;
+  opacity: 0.9;
+}
+
+/* ---- 鼻子 ---- */
+.nose {
+  position: absolute;
+  top: 110px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 20px;
+  height: 14px;
+  background: #e8787a;
+  border-radius: 50% 50% 45% 45%;
+}
+
+/* ---- 嘴巴 ---- */
+.mouth {
+  position: absolute;
+  top: 128px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.mouth-line {
+  position: absolute;
+  width: 24px;
+  height: 14px;
+  border-bottom: 2.5px solid #8b5e3c;
+  border-radius: 0 0 50% 50%;
+}
+
+.mouth-left {
+  left: -25px;
+  border-right: 2.5px solid #8b5e3c;
+}
+
+.mouth-right {
+  left: 1px;
+  border-left: 2.5px solid #8b5e3c;
+}
+
+/* ---- 胡须 ---- */
+.whiskers {
+  position: absolute;
+  top: 110px;
+}
+
+.whiskers-left {
+  left: -15px;
+}
+
+.whiskers-right {
+  right: -15px;
+}
+
+.whisker {
+  position: absolute;
+  width: 40px;
+  height: 1.5px;
+  background: #8b5e3c;
+  opacity: 0.7;
+  border-radius: 1px;
+}
+
+.whiskers-left .w1 { top: 0;  transform: rotate(-8deg); }
+.whiskers-left .w2 { top: 8px;  transform: rotate(0deg); }
+.whiskers-left .w3 { top: 16px; transform: rotate(8deg); }
+
+.whiskers-right .w1 { top: 0;  right: 0; transform: rotate(8deg); }
+.whiskers-right .w2 { top: 8px;  right: 0; transform: rotate(0deg); }
+.whiskers-right .w3 { top: 16px; right: 0; transform: rotate(-8deg); }
+
+/* ---- 猫咪问候语 ---- */
+.cat-greeting {
+  margin-top: 30px;
+  font-size: 18px;
+  color: #c08460;
+  font-weight: 500;
+  letter-spacing: 2px;
+  animation: bounce 2s ease-in-out infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+/* ========== 右侧：登录表单 ========== */
+.login-section {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.login-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 48px 40px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08), 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.login-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #3d2b1f;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.login-subtitle {
+  font-size: 14px;
+  color: #a08c80;
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+/* ---- 表单 ---- */
+.form-group {
+  margin-bottom: 22px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: #5c4a3e;
+  margin-bottom: 8px;
+}
+
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-wrapper input {
+  width: 100%;
+  padding: 14px;
+  border: 2px solid #e8d5c8;
+  border-radius: 12px;
+  font-size: 15px;
+  color: #3d2b1f;
+  background: #fdf9f6;
+  transition: all 0.25s ease;
+  outline: none;
+}
+
+.input-wrapper input:focus {
+  border-color: #e8976c;
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(232, 151, 108, 0.12);
+}
+
+.input-wrapper input::placeholder {
+  color: #c4a898;
+}
+
+/* ---- 密码错误抖动 ---- */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+
+/* ---- 登录按钮 ---- */
+.login-btn {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(135deg, #e8976c, #d47850);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 4px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 15px rgba(212, 120, 80, 0.3);
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 25px rgba(212, 120, 80, 0.4);
+}
+
+.login-btn:active {
+  transform: translateY(0);
+}
+
+/* ========== 响应式 ========== */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    gap: 20px;
+    padding: 24px;
+  }
+
+  .cat {
+    width: 200px;
+    height: 240px;
+    transform: scale(0.8);
+  }
+
+  .login-card {
+    padding: 32px 24px;
+  }
+}
+
+@media (max-width: 400px) {
+  .container {
+    gap: 12px;
+    padding: 12px;
+  }
+
+  .cat {
+    transform: scale(0.6);
+    transform-origin: top center;
+  }
+
+  .login-card {
+    padding: 24px 16px;
+  }
+
+  .login-title {
+    font-size: 22px;
+  }
+
+  .login-subtitle {
+    font-size: 13px;
+    margin-bottom: 24px;
+  }
+
+  .cat-greeting {
+    font-size: 14px;
+    margin-top: 12px;
+  }
+}
